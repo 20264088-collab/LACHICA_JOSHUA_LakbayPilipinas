@@ -1,0 +1,174 @@
+:root{--sea:#063852;--sea-light:#0d5a78;--sun:#f6b92b;--bg:#f5f8f7;--ink:#17242e;--muted:#4f6268;--line:#dce7e6;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:17px}
+h1,h2,h3,nav,.tag,.button,.eyebrow,.facts{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(6,56,82,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:20px}
+.logo{display:flex;align-items:center;gap:9px;color:#fff;font-weight:700;font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:18px;text-decoration:none;letter-spacing:0}
+.logo:before{content:"";width:10px;height:28px;border-radius:8px;background:var(--sun);box-shadow:6px 0 0 rgba(246,185,43,.35)}
+nav{display:flex;align-items:center;gap:3px}
+nav a{color:#dbeaf0;text-decoration:none;padding:8px 11px;font-size:14px;font-weight:750;border-radius:999px;transition:.2s ease}
+nav a:hover,nav a.active{color:var(--sea);background:var(--sun)}
+
+.hero{position:relative;overflow:hidden;isolation:isolate;display:grid;align-items:center;min-height:520px;background:linear-gradient(100deg,rgba(4,45,68,.98) 5%,rgba(7,77,105,.82) 58%,rgba(7,77,105,.28)),url('../images/home-hero.jpg') center 58%/cover;color:#fff;padding:112px 0 120px;border-bottom:8px solid var(--sun)}
+.hero:after{content:"";position:absolute;z-index:-1;right:-70px;bottom:-240px;width:480px;height:480px;border:1px solid rgba(255,255,255,.22);border-radius:50%;box-shadow:0 0 0 55px rgba(255,255,255,.035),0 0 0 110px rgba(255,255,255,.025)}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;color:var(--sun);font-size:13px;font-weight:850;text-transform:uppercase;letter-spacing:.16em}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+.hero h1{font-size:clamp(44px,7vw,76px);line-height:.98;margin:0 0 22px;max-width:11ch;letter-spacing:-.045em;text-wrap:balance}
+.hero p{font-size:20px;color:#edf5f7;max-width:54ch;margin:0 0 32px;text-wrap:pretty}
+.button{display:inline-block;padding:14px 22px;border-radius:999px;background:var(--sun);color:#17303f;text-decoration:none;font-size:15px;font-weight:850;box-shadow:0 12px 28px rgba(0,0,0,.18);transition:.2s ease}
+.button:hover{background:#ffca55;transform:translateY(-3px)}
+.button-secondary{margin-left:10px;border:1px solid rgba(255,255,255,.7);background:transparent;color:#fff;box-shadow:none}
+.button-secondary:hover{background:#fff;color:var(--sea)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+section{padding:84px 0}
+h2{font-size:clamp(32px,4vw,44px);line-height:1.12;color:var(--sea);margin:0 0 18px;letter-spacing:-.035em;position:relative}
+h2:after{content:"";display:block;width:52px;height:4px;margin-top:14px;border-radius:99px;background:var(--sun)}
+.intro{color:var(--muted);max-width:72ch;margin:0;font-size:19px;text-wrap:pretty}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.fact{padding:18px 20px;border-left:3px solid var(--sun);background:#fff;border-radius:6px;box-shadow:0 5px 18px rgba(20,60,75,.05)}
+.fact strong{display:block;color:var(--sea);font-size:22px}
+.fact span{color:var(--muted);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:38px}
+.collection-search{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.collection-search label{color:var(--sea);font:700 14px/1.4 system-ui,sans-serif}
+.collection-search input{width:min(100%,360px);min-height:42px;padding:9px 12px;border:1px solid var(--line);border-radius:4px;background:var(--white);color:var(--ink);font:16px/1.4 system-ui,sans-serif}
+.search-status{margin:0 0 0 auto;color:var(--muted);font:14px/1.5 system-ui,sans-serif}
+.card[hidden]{display:none}
+.calendar-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.calendar-controls label{color:var(--sea);font:700 14px/1.4 system-ui,sans-serif}
+.calendar-controls select{min-width:190px;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:var(--white);color:var(--ink);font:inherit}
+.calendar-status{margin:0 0 0 auto;color:var(--muted);font:14px/1.5 system-ui,sans-serif}
+.festival-card[hidden]{display:none}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 7px 24px rgba(20,60,75,.07);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-7px);border-color:#bfd1d5;box-shadow:0 18px 38px rgba(20,60,75,.13)}
+.alt .card{background:var(--bg)}
+.pic{height:210px;background:linear-gradient(135deg,#dce9ea,#95b6bb);overflow:hidden;position:relative}
+.pic.emoji{display:grid;place-items:center;font-size:88px;line-height:1}
+.pic:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(6,56,82,.16),transparent 45%)}
+.pic img{transition:transform .35s ease}
+.card:hover .pic img{transform:scale(1.035)}
+.card div.t{padding:20px 22px 24px}
+.card h3{margin:0 0 8px;font-size:20px;line-height:1.25;color:var(--sea)}
+.card p{margin:0;font-size:15.5px;line-height:1.7;color:var(--muted)}
+.tag{display:inline-block;margin-top:14px;font-size:12px;font-weight:850;text-transform:uppercase;letter-spacing:.06em;color:var(--sea);background:#fdf0cc;padding:5px 10px;border-radius:99px}
+
+footer{background:#052f49;color:#c4d8e5;padding:36px 24px;font-family:system-ui,sans-serif;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-brand{color:#fff;font-weight:850;font-size:17px}
+.footer-link{color:#c4d8e5;font-size:13px;font-weight:700;text-underline-offset:3px}
+.footer-link:hover{color:#fff}
+.image-credits{max-width:1120px;margin:22px auto 0;padding:0 24px;color:#c4d8e5;font-size:13px}
+.image-credits summary{color:#fff;font:700 13px/1.5 system-ui,sans-serif;cursor:pointer}
+.image-credits .credits-list{margin:14px 0 0}
+.image-credits .credits-list li{border-color:rgba(255,255,255,.16)}
+.image-credits .credits-list a{color:#f6b92b}
+
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.skip-link{position:absolute;left:-9999px;top:auto}
+.skip-link:focus{left:16px;top:10px;z-index:100;padding:8px 12px;background:#fff;color:var(--sea);border-radius:4px}
+
+.page-intro{padding:76px 0 64px;background:#fff;border-bottom:1px solid var(--line)}
+.page-intro p{max-width:65ch;margin:0;color:var(--muted);font-size:19px}
+.trip-hero{position:relative;isolation:isolate;display:grid;align-items:end;min-height:390px;padding:72px 0 62px;overflow:hidden;background:#063852 url('../images/home-hero.jpg') center 55%/cover;color:#fff;border-bottom:6px solid var(--sun)}
+.trip-hero:before{content:"";position:absolute;z-index:0;inset:0;background:rgba(6,56,82,.52)}
+.trip-hero .wrap{position:relative;z-index:1}
+.trip-hero .eyebrow{margin-bottom:12px}
+.trip-hero h1{max-width:12ch;margin:0 0 14px;color:#fff;font-size:52px;line-height:1.04;letter-spacing:0}
+.trip-hero p{max-width:58ch;margin:0 0 24px;color:#edf5f7;font-size:19px}
+.season-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.season-panel{padding:22px 24px;border-left:3px solid var(--sun);background:#fff;border-radius:4px}
+.season-panel h3{margin:0 0 8px;color:var(--sea);font-size:19px}
+.season-panel p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.season-panel a,.trip-links a{color:var(--sea-light);font:700 14px/1.5 system-ui,sans-serif}
+.trip-days{margin:14px 0 0;padding-left:20px;color:var(--muted);font-size:15px;line-height:1.55}
+.trip-days li+li{margin-top:5px}
+.trip-route{margin:10px 0 0;color:var(--muted);font:14px/1.5 system-ui,sans-serif}
+.trip-route strong{color:var(--sea)}
+.trip-route+.trip-route{margin-top:4px}
+.trip-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.trip-builder-section{background:#fff;border-bottom:1px solid var(--line)}
+.trip-builder-form{display:grid;gap:22px;margin-top:26px}
+.destination-picker{margin:0;padding:0;border:0}
+.destination-picker legend{margin-bottom:12px;color:var(--sea);font:700 16px/1.4 system-ui,sans-serif}
+.destination-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 18px}
+.destination-choice{display:flex;align-items:flex-start;gap:9px;color:var(--ink);font:15px/1.4 system-ui,sans-serif}
+.destination-choice input{width:18px;height:18px;flex:0 0 18px;margin:1px 0 0;accent-color:var(--sea)}
+.planner-fields{display:flex;flex-wrap:wrap;gap:16px}
+.planner-field{display:grid;gap:7px;min-width:220px;color:var(--sea);font:700 14px/1.4 system-ui,sans-serif}
+.planner-field input,.planner-field select{min-height:42px;padding:9px 12px;border:1px solid var(--line);border-radius:4px;background:var(--white);color:var(--ink);font:16px/1.4 system-ui,sans-serif}
+.planner-status{margin:0;color:#8a2f24;font:14px/1.5 system-ui,sans-serif}
+.planner-actions{display:flex;flex-wrap:wrap;gap:10px}
+.button-plain{border:1px solid var(--line);background:transparent;color:var(--sea);box-shadow:none}
+.button-plain:hover{background:#e8f0f0}
+.itinerary-result{margin-top:30px;padding:22px 24px;border-left:3px solid var(--sun);background:var(--bg)}
+.itinerary-result-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.itinerary-result-header h3{margin:0;color:var(--sea);font-size:22px}
+.itinerary-result-header p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.itinerary-days{display:grid;gap:0;margin:18px 0 0;padding:0;list-style:none}
+.itinerary-days li{display:grid;grid-template-columns:82px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.itinerary-day-label{color:var(--sea);font:700 14px/1.5 system-ui,sans-serif}
+.itinerary-day-content a{color:var(--sea-light);font:700 15px/1.5 system-ui,sans-serif}
+.itinerary-day-content p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.itinerary-note{margin:16px 0 0;color:var(--muted);font-size:13px}
+.credits-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:32px 0;padding:0;list-style:none}
+.credits-list li{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.credits-list a{color:var(--sea-light)}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+  body{font-size:16px}
+  header .wrap{align-items:flex-start;padding-top:10px;padding-bottom:9px;flex-direction:column;gap:7px}
+  nav{width:100%;overflow-x:auto;padding-bottom:3px;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  nav a{padding:7px 8px;white-space:nowrap;font-size:13px}
+  .hero{min-height:470px;padding:76px 0 88px;background-position:62% center}
+  .hero h1{font-size:clamp(40px,13vw,58px)}
+  .hero p{font-size:18px}
+  section{padding:62px 0}
+  .page-intro{padding:58px 0}
+  .trip-hero{min-height:330px;padding:58px 0 48px;background-position:60% center}
+  .trip-hero h1{font-size:42px}
+  .trip-hero p{font-size:17px}
+  .season-grid{grid-template-columns:1fr}
+  .destination-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .planner-field{width:100%;min-width:0}
+  .itinerary-result-header{flex-direction:column}
+  .itinerary-days li{grid-template-columns:1fr;gap:4px}
+  .credits-list{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .fact{padding:14px 18px}
+  .cards{grid-template-columns:1fr}
+  .search-status{width:100%;margin-left:0}
+  .calendar-status{width:100%;margin-left:0}
+  .pic{height:230px}
+  footer .wrap{flex-direction:column;text-align:center}
+}
+
+@media print{
+  header,footer,.skip-link,.page-intro,.trip-builder-form,.trip-seasons,#sample-itineraries,.print-button{display:none!important}
+  body{background:#fff;color:#000;font-size:12pt}
+  main section{padding:0!important;background:#fff!important;border:0!important}
+  .itinerary-result[hidden]{display:none!important}
+  .itinerary-result:not([hidden]){display:block!important;margin:0;padding:0;border:0;background:#fff}
+  .itinerary-days li{break-inside:avoid}
+}
+
+.page-intro h1{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:var(--sea);margin:0 0 14px;font-size:clamp(30px,5vw,44px);line-height:1.15}
+.columns{column-count:2;column-gap:32px}
+.columns h2{font-size:22px;break-after:avoid}
+.chart{width:100%;max-width:520px;font:12px system-ui,sans-serif}
+table{border-collapse:collapse}th,td{border:1px solid var(--line);padding:8px 16px;text-align:left}
+.ask{display:grid;gap:8px;max-width:480px}.ask input,.ask textarea{font:inherit;padding:8px;width:100%}
+audio{max-width:100%}
+nav{flex-wrap:wrap}
+footer .wrap{flex-wrap:wrap}
+@media(max-width:760px){.columns{column-count:1}header{position:static}nav{overflow:visible}h1,h2{overflow-wrap:break-word}}
