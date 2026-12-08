@@ -6,11 +6,11 @@
 
 ## Page List
 1. Home (index.html)
-2. Filipino Culture and Heritage (pages/filipino-culture.html)
+2. Filipino Culture and Heritage (pages/culture.html)
 3. Useful Filipino Phrases (pages/phrases.html)
 4. Plan a Trip (pages/plan-a-trip.html)
 5. Destinations (pages/destinations.html)
-6. Popular Filipino Dishes (pages/filipino-dishes.html)
+6. Popular Filipino Dishes (food-dishes.html)
 7. Festivals (pages/festivals.html)
 8. Travel Tips (pages/travel-tips.html)
 9. Help and FAQ (pages/help.html)
