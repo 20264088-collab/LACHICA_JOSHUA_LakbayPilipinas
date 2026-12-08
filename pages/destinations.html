@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Popular destinations in the Philippines.">
+<title>Popular Destinations - Lakbay Pilipinas</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+<div class="wrap">
+<a class="logo" href="../index.html">Lakbay Pilipinas</a>
+<nav aria-label="Main navigation">
+<a href="../index.html">Home</a>
+<a href="destinations.html" class="active" aria-current="page">Destinations</a>
+<a href="plan-a-trip.html">Plan a Trip</a>
+<a href="culture.html">Culture</a>
+<a href="festivals.html">Festivals</a>
+<a href="food.html">Food</a>
+<a href="travel-tips.html">Travel Tips</a>
+<a href="phrases.html">Phrases</a>
+<a href="help.html">Help</a>
+</nav>
+</div>
+</header>
+<main id="main-content">
+<section class="page-intro">
+  <div class="wrap">
+    <h1>Popular Destinations</h1>
+    <p>Discover beaches, mountains, historic towns and natural wonders across the Philippine islands.</p>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap">
+    <div class="collection-search">
+      <label for="destination-search">Search destinations</label>
+      <input id="destination-search" type="search" placeholder="Try Palawan or Bohol" aria-controls="destination-cards" data-card-search data-search-grid="destination-cards" data-singular="destination" data-plural="destinations">
+      <p class="search-status" id="destination-search-status" role="status" aria-live="polite"></p>
+    </div>
+    <div class="cards" id="destination-cards">
+    <div class="card" id="destination-palawan"><div class="pic"><img src="https://images.trvl-media.com/place/6046867/8b7202c6-3f7e-44d8-990a-a031a219859f.jpg?impolicy=fcrop&w=450&h=280&q=medium" alt="Palawan" loading="lazy"></div><div class="t"><h3>Palawan</h3><p>Beautiful beaches, clear water, lagoons and limestone cliffs. Go island hopping in El Nido or visit the Underground River.</p></div></div>
+    <div class="card" id="destination-cebu"><div class="pic"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe4cRxyl5b-R6DrAZbRAJak2i1ackmuAkRGwtze_UgB9e5plYqbwsMgQ8h&s=10" alt="Cebu" loading="lazy"></div><div class="t"><h3>Cebu</h3><p>Waterfalls, beaches, historical places and delicious food. Swim at Kawasan Falls and try the famous Cebu lechon.</p></div></div>
+    <div class="card" id="destination-boracay"><div class="pic"><img src="https://images.trvl-media.com/place/8793/5d5c9d8e-cb98-4ac3-8856-1b167f666d6f.jpg?impolicy=fcrop&w=512&h=288&q=medium" alt="Boracay" loading="lazy"></div><div class="t"><h3>Boracay</h3><p>A white sand beach, beautiful sunsets and fun water activities like sailing and kiteboarding.</p></div></div>
+    <div class="card" id="destination-bohol"><div class="pic"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_Hills_Bohol_Philippines.jpg?width=800" alt="Bohol's Chocolate Hills" loading="lazy"></div><div class="t"><h3>Bohol</h3><p>Home of the Chocolate Hills, tiny tarsiers and calm river cruises. Add island hopping and diving at nearby Panglao.</p></div></div>
+    <div class="card" id="destination-siargao"><div class="pic"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_9_October_2026.jpg?width=800" alt="Cloud 9 surf tower and boardwalk in Siargao" loading="lazy"></div><div class="t"><h3>Siargao</h3><p>A world-famous surfing beach in Siargao known for powerful reef breaks, a scenic boardwalk and beautiful ocean views.</p></div></div>
+    <div class="card" id="destination-banaue"><div class="pic"><img src="https://www.unchartedphilippines.com/images/philippines/ifugao-31_1280x850mm.jpg" alt="Banaue Rice Terraces" loading="lazy"></div><div class="t"><h3>Banaue Rice Terraces</h3><p>Ancient rice terraces carved into the mountains of Ifugao by hand, over two thousand years ago. A UNESCO World Heritage Site.</p></div></div>
+    <div class="card" id="destination-vigan"><div class="pic"><img src="https://cdn.tatlerasia.com/asiatatler/i/ph/2021/05/14120924-untitled_cover_1085x694.png" alt="Vigan" loading="lazy"></div><div class="t"><h3>Vigan</h3><p>A Spanish colonial town with cobblestone streets and old stone houses. Take a horse-drawn carriage ride through the old city.</p></div></div>
+    <div class="card" id="destination-batanes"><div class="pic"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ivatan_stone_houses.jpg?width=800" alt="Traditional Ivatan stone houses in Batanes" loading="lazy"></div><div class="t"><h3>Batanes</h3><p>A northern island province of dramatic cliffs, rolling grasslands and old Ivatan stone houses built to withstand strong typhoon winds.</p></div></div>
+    <div class="card" id="destination-mayon-volcano"><div class="pic"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mayon_Volcano_and_the_rice_paddies.jpg?width=800" alt="Mayon Volcano rising behind rice paddies in Albay" loading="lazy"></div><div class="t"><h3>Mayon Volcano</h3><p>An active volcano near Legazpi City in Albay, famous for its near-perfect cone. Visit viewpoints and nearby heritage sites, and follow local safety advisories.</p></div></div>
+  </div></div>
+</section>
+</main>
+<footer>
+<div class="wrap"><div class="footer-brand">Lakbay Pilipinas</div><div>Contact: youremail@example.com</div><a class="footer-link" href="help.html">Help and FAQ</a><a class="footer-link" href="../index.html#image-credits">Image Credits</a></div>
+</footer>
+<script>
+document.querySelectorAll('[data-card-search]').forEach((searchInput) => {
+  const cardGrid = document.getElementById(searchInput.dataset.searchGrid);
+  const status = document.getElementById(`${searchInput.id}-status`);
+  const cards = Array.from(cardGrid.querySelectorAll('.card'));
+  const singular = searchInput.dataset.singular;
+  const plural = searchInput.dataset.plural;
+
+  function updateResults() {
+    const query = searchInput.value.trim().toLocaleLowerCase();
+    let visibleCount = 0;
+
+    cards.forEach((card) => {
+      const matches = card.textContent.toLocaleLowerCase().includes(query);
+      card.hidden = !matches;
+      if (matches) visibleCount += 1;
+    });
+
+    if (!query) {
+      status.textContent = `${cards.length} ${plural} available`;
+    } else if (visibleCount === 0) {
+      status.textContent = `No ${plural} found`;
+    } else {
+      const itemLabel = visibleCount === 1 ? singular : plural;
+      status.textContent = `${visibleCount} ${itemLabel} found`;
+    }
+  }
+
+  searchInput.addEventListener('input', updateResults);
+  updateResults();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sample itineraries and seasonal planning for a trip to the Philippines.">
+<title>Plan a Trip - Lakbay Pilipinas</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+<div class="wrap">
+<a class="logo" href="../index.html">Lakbay Pilipinas</a>
+<nav aria-label="Main navigation">
+<a href="../index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="plan-a-trip.html" class="active" aria-current="page">Plan a Trip</a>
+<a href="culture.html">Culture</a>
+<a href="festivals.html">Festivals</a>
+<a href="food.html">Food</a>
+<a href="travel-tips.html">Travel Tips</a>
+<a href="phrases.html">Phrases</a>
+<a href="help.html">Help</a>
+</nav>
+</div>
+</header>
+<main id="main-content">
+<section class="trip-hero" aria-labelledby="trip-page-title">
+  <div class="wrap">
+    <span class="eyebrow">A route that fits your pace</span>
+    <h1 id="trip-page-title">Plan a Trip</h1>
+    <p>Choose where to go, how long to stay, and when to travel. Build a flexible first draft for your time in the Philippines.</p>
+    <a class="button" href="#itinerary-form">Build your itinerary</a>
+  </div>
+</section>
+<section class="trip-builder-section" aria-labelledby="builder-heading">
+  <div class="wrap">
+    <h2 id="builder-heading">Build Your Itinerary</h2>
+    <form class="trip-builder-form" id="itinerary-form">
+      <fieldset class="destination-picker">
+        <legend>Choose up to three destinations</legend>
+        <div class="destination-choices">
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="palawan"><span>Palawan</span></label>
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="cebu"><span>Cebu</span></label>
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="boracay"><span>Boracay</span></label>
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="bohol"><span>Bohol</span></label>
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="siargao"><span>Siargao</span></label>
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="banaue"><span>Banaue Rice Terraces</span></label>
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="vigan"><span>Vigan</span></label>
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="batanes"><span>Batanes</span></label>
+          <label class="destination-choice"><input type="checkbox" name="itinerary-destination" value="mayon-volcano"><span>Mayon Volcano</span></label>
+        </div>
+      </fieldset>
+      <div class="planner-fields">
+        <label class="planner-field" for="trip-duration">
+          <span>Trip length (days)</span>
+          <input id="trip-duration" type="number" min="3" max="21" step="1" value="7" required>
+        </label>
+        <label class="planner-field" for="trip-season">
+          <span>Travel season</span>
+          <select id="trip-season">
+            <option value="dry">Dry season (November to May)</option>
+            <option value="rainy">Rainy season (June to October)</option>
+          </select>
+        </label>
+      </div>
+      <p class="planner-status" id="planner-status" role="status" aria-live="polite" hidden></p>
+      <div class="planner-actions">
+        <button class="button" type="submit">Build itinerary</button>
+        <button class="button button-plain" type="reset">Clear</button>
+      </div>
+    </form>
+    <div class="itinerary-result" id="itinerary-result" role="region" aria-labelledby="itinerary-title" hidden>
+      <div class="itinerary-result-header">
+        <div>
+          <h3 id="itinerary-title"></h3>
+          <p id="itinerary-season-note"></p>
+        </div>
+        <button class="button button-plain print-button" id="print-itinerary" type="button">Print itinerary</button>
+      </div>
+      <ol class="itinerary-days" id="itinerary-days"></ol>
+      <p class="itinerary-note">This is a draft. Inter-island transfers can take most of a day; confirm current schedules and leave room for weather changes.</p>
+    </div>
+  </div>
+</section>
+<section class="trip-seasons">
+  <div class="wrap">
+    <h2>Travel Seasons</h2>
+    <div class="season-grid">
+      <article class="season-panel">
+        <h3>Dry Season · November to May</h3>
+        <p>Generally sunnier days make this a popular time for beaches and island hopping. March to May can be especially hot; book inter-island travel early and plan shade and water breaks.</p>
+        <a href="travel-tips.html#tip-best-time">Season and packing tips</a>
+      </article>
+      <article class="season-panel">
+        <h3>Rainy Season · June to October</h3>
+        <p>Expect more rain and possible typhoons. Keep a buffer before flights, check local forecasts, and be ready to reschedule boat trips and outdoor activities.</p>
+        <a href="travel-tips.html#tip-rainy-season">Weather and safety tips</a>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="alt" id="sample-itineraries">
+  <div class="wrap">
+    <h2>Sample Itineraries</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="pic"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_Hills_Bohol_Philippines.jpg?width=800" alt="Chocolate Hills in Bohol" loading="lazy"></div>
+        <div class="t">
+          <h3>Cebu and Bohol</h3>
+          <span class="tag">5 days</span>
+          <p class="trip-route"><strong>Route:</strong> Cebu City → Panglao, Bohol</p>
+          <p class="trip-route"><strong>Transfer:</strong> Allow time for the Cebu–Bohol ferry and port transfers.</p>
+          <ol class="trip-days">
+            <li>Explore Cebu City and its heritage sites.</li>
+            <li>Choose a Cebu beach or waterfall day.</li>
+            <li>Take the ferry to Bohol and settle in Panglao.</li>
+            <li>Visit the Chocolate Hills and nearby countryside.</li>
+            <li>Enjoy a relaxed beach morning before departure.</li>
+          </ol>
+          <div class="trip-links">
+            <a href="destinations.html#destination-cebu">Cebu</a>
+            <a href="destinations.html#destination-bohol">Bohol</a>
+            <a href="travel-tips.html#tip-between-islands">Island transport tips</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic"><img src="../images/home-hero.jpg" alt="Limestone islands and clear water in the Philippines" loading="lazy"></div>
+        <div class="t">
+          <h3>Palawan Highlights</h3>
+          <span class="tag">6 days</span>
+          <p class="trip-route"><strong>Route:</strong> Puerto Princesa → El Nido</p>
+          <p class="trip-route"><strong>Transfer:</strong> The road journey to El Nido can take most of a day; leave a buffer before flights.</p>
+          <ol class="trip-days">
+            <li>Arrive in Puerto Princesa and keep the first evening easy.</li>
+            <li>Visit the Underground River or explore town.</li>
+            <li>Travel to El Nido and allow time for the road journey.</li>
+            <li>Spend two days on island-hopping tours and beaches.</li>
+            <li>Keep a buffer before your return flight.</li>
+          </ol>
+          <div class="trip-links">
+            <a href="destinations.html#destination-palawan">Palawan</a>
+            <a href="travel-tips.html#tip-between-islands">Transport tips</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ivatan_stone_houses.jpg?width=800" alt="Ivatan stone houses in Batanes" loading="lazy"></div>
+        <div class="t">
+          <h3>Batanes Island Escape</h3>
+          <span class="tag">5 days</span>
+          <p class="trip-route"><strong>Route:</strong> Basco → North Batan → South Batan → Sabtang</p>
+          <p class="trip-route"><strong>Transfer:</strong> Boat crossings depend on sea and weather conditions.</p>
+          <ol class="trip-days">
+            <li>Arrive in Basco and explore nearby viewpoints.</li>
+            <li>See the northern part of Batan Island.</li>
+            <li>Explore southern Batan and its stone villages.</li>
+            <li>Plan a Sabtang visit if sea conditions allow.</li>
+            <li>Keep a weather buffer before departure.</li>
+          </ol>
+          <div class="trip-links">
+            <a href="destinations.html#destination-batanes">Batanes</a>
+            <a href="travel-tips.html#tip-rainy-season">Weather tips</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+<div class="wrap"><div class="footer-brand">Lakbay Pilipinas</div><div>Contact: youremail@example.com</div><a class="footer-link" href="help.html">Help and FAQ</a><a class="footer-link" href="../index.html#image-credits">Image Credits</a></div>
+</footer>
+<script>
+const f=document.getElementById('itinerary-form'),box=document.getElementById('itinerary-result'),msg=document.getElementById('planner-status'),$=i=>document.getElementById(i);
+f.addEventListener('submit',e=>{e.preventDefault();
+const p=[...f.querySelectorAll('input:checked')].map(c=>c.nextElementSibling.textContent),n=+$('trip-duration').value;
+msg.hidden=p.length>=1&&p.length<=3;box.hidden=!msg.hidden;
+if(!msg.hidden){msg.textContent='Choose one to three destinations.';return;}
+$('itinerary-title').textContent=n+'-day draft itinerary';
+$('itinerary-season-note').textContent=$('trip-season').value==='dry'?'Dry season: plan for heat and book early.':'Rainy season: check forecasts and keep buffer days.';
+$('itinerary-days').innerHTML=Array.from({length:n},(_,i)=>`<li><span class="itinerary-day-label">Day ${i+1}</span><span>${p[Math.floor(i*p.length/n)]}</span></li>`).join('');});
+f.addEventListener('reset',()=>{box.hidden=true;msg.hidden=true;});
+$('print-itinerary').addEventListener('click',()=>window.print());
+</script>
+</body>
+</html>
